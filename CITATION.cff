@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Si vous utilisez ce rapport dans vos travaux, merci de le citer comme ci-dessous."
+title: "Image-to-Image Translation: Satellite Images to Maps"
+abstract: >-
+  Rapport de Projet de Fin d'Études portant sur la traduction d'images
+  satellites vers des cartes routières à l'aide de deux réseaux antagonistes
+  génératifs conditionnels : Pix2Pix (supervisé) et CycleGAN (non supervisé).
+  Conception, implémentation, évaluation et comparaison des deux approches.
+type: thesis
+thesis-type: "Master's thesis"
+authors:
+  - family-names: "Jamhour"
+    given-names: "Yousra"
+    email: "jamhouryousra@gmail.com"
+date-released: 2022-07-01
+year: 2022
+institution:
+  name: "École Nationale Supérieure d'Informatique et d'Analyse des Systèmes (ENSIAS), Université Mohammed V"
+  city: "Rabat"
+  country: "MA"
+keywords:
+  - "deep learning"
+  - "GAN"
+  - "Pix2Pix"
+  - "CycleGAN"
+  - "computer vision"
+  - "image-to-image translation"
+  - "satellite imagery"
+  - "cartography"
+license: "CC-BY-NC-ND-4.0"
